@@ -31,7 +31,7 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 <br>
 
 ### The polygon attributes:
-Check that the following attributes:
+Check the following attributes:
 - `zone_code` in name header
 - `tariff_range` in description field
 - `styleUrl` _#style6_ or less (more than 6 styles is useless in our Usecase)
