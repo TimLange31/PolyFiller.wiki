@@ -1,10 +1,10 @@
-Welcome to the PolyFiller wiki!
+# Welcome to the PolyFiller wiki!
 
-### Polyfiller uses the Mapbox API to generate streetnames out of the corresponding coordinates
-***
+## Polyfiller uses the Mapbox API to generate streetnames out of the corresponding coordinates
 
-To get an usable API Key for PolyFiller go to the [Mapbox Website](https://www.mapbox.com/) and create an account. <br>
-After that go to: https://account.mapbox.com/ and copy that Token into PolyFiller. <br>
+To get an usable API Key for PolyFiller follow these steps:
+- Go to the [Mapbox Website](https://www.mapbox.com/) and create an account. <br>
+- After that go to: https://account.mapbox.com/ and copy that Token into PolyFiller. <br>
 PolyFiller saves this token into a .key file so you don't have to insert it multiple times.
 
 
