@@ -1,9 +1,9 @@
 # Welcome to the PolyFiller wiki!
 
 Index:
-- 
+- [Mapbox API](https://github.com/TimLangePN/PolyFiller/wiki#polyfiller-uses-the-mapbox-api-to-generate-street-names-out-of-the-corresponding-coordinates)
 
-#
+# 
 
 
 > ### _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
