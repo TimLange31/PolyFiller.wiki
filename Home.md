@@ -62,4 +62,4 @@ Please make sure to only use KML files with non overlapping polygons.
 
 > ## _Saving a KML in QGIS_
 
-![QGIS Export](https://cdn.discordapp.com/attachments/794375869573365794/859409450071097384/QGIS-EXPORT-SS.png)
+![QGIS Export](https://cdn.discordapp.com/attachments/794375869573365794/859409704811626496/QGIS-EXPORT-SS.png)
