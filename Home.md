@@ -3,6 +3,7 @@
 - [Mapbox Token](https://github.com/TimLangePN/PolyFiller/wiki#polyfiller-uses-the-mapbox-api-to-generate-street-names-out-of-the-corresponding-coordinates)
 - [KML Attributes](https://github.com/TimLangePN/PolyFiller/wiki#checking-for-attributes-in-the-kml-file)
 - [Exporting in QGIS](https://github.com/TimLangePN/PolyFiller/wiki#kml-export-in-qgis)
+- [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)
 
 # 
 
