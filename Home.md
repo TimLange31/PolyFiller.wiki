@@ -46,7 +46,7 @@ Check the following attributes:
 <br>
 
 ### The coordinates:
-Please make sure to only use KML files with non overlapping polygons.
+only use KML files with non overlapping polygons.
 > _KML Example_:
 ```html
 <coordinates>
