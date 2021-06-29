@@ -68,5 +68,3 @@ Exporting your SHP File to a KML can be a bit tricky, but by using the following
 ![QGIS Export](https://cdn.discordapp.com/attachments/794375869573365794/859409704811626496/QGIS-EXPORT-SS.png)
 
 #
-
-<br>
