@@ -19,13 +19,19 @@ _PolyFiller stores this token into a KEY file so you don't have to insert it mul
 > ### _Checking for attributes in the KML File_
 
 ### The name header and name of the file:
-Make sure that **both** the file name and header are `country_prefix + city_name` (e.g. FR_Toulouse) <br>
+Check that **both** the file name and header are `country_prefix + city_name` (e.g. FR_Toulouse) <br>
 > _KML Example_:
 ```html
 <name>FR_Toulouse</name>
 ```
 
 ### The polygon attributes:
+Check that the following attributes are filled:
+- `zone_code` in name header
+- `tariff_range` in description field
+- `styleUrl` _#style6_ or a lower number (more than 6 styles is useless in our Usecase)
+
+> _KML Example_:
 ```html
 <name>55</name>
 <description><![CDATA[<p>4 - 4,99</p>]]></description>
@@ -33,6 +39,8 @@ Make sure that **both** the file name and header are `country_prefix + city_name
 ```
 
 ### The coordinates:
+
+> _KML Example_:
 ```html
 <coordinates>
     1.4296621437324202,43.59769370449716,0.000
