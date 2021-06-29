@@ -29,7 +29,7 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 Check that the following attributes are filled:
 - `zone_code` in name header
 - `tariff_range` in description field
-- `styleUrl` _#style6_ or a lower number (more than 6 styles is useless in our Usecase)
+- `styleUrl` _#style6_ or less (more than 6 styles is useless in our Usecase)
 
 > _KML Example_:
 ```html
