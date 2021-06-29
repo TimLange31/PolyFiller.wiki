@@ -1,6 +1,5 @@
 # Welcome to the PolyFiller wiki!
 
-Index:
 - [Mapbox API](https://github.com/TimLangePN/PolyFiller/wiki#polyfiller-uses-the-mapbox-api-to-generate-street-names-out-of-the-corresponding-coordinates)
 - [KML Attributes](https://github.com/TimLangePN/PolyFiller/wiki#checking-for-attributes-in-the-kml-file)
 - [Saving in QGIS](https://github.com/TimLangePN/PolyFiller/wiki#saving-a-kml-in-qgis)
