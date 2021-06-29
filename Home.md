@@ -31,7 +31,7 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 <br>
 
 ### The polygon attributes:
-Check that the following attributes are filled:
+Check that the following attributes:
 - `zone_code` in name header
 - `tariff_range` in description field
 - `styleUrl` _#style6_ or less (more than 6 styles is useless in our Usecase)
@@ -46,7 +46,7 @@ Check that the following attributes are filled:
 <br>
 
 ### The coordinates:
-
+Please make sure to only use KML files with non overlapping polygons.
 > _KML Example_:
 ```html
 <coordinates>
@@ -61,3 +61,4 @@ Check that the following attributes are filled:
 <br>
 
 > ## _Saving a KML in QGIS_
+
