@@ -5,7 +5,6 @@ Index:
 
 # 
 
-
 > ### _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
 
 To get an usable API Key for PolyFiller follow these steps:
@@ -14,4 +13,6 @@ To get an usable API Key for PolyFiller follow these steps:
 _PolyFiller stores this token into a KEY file so you don't have to insert it multiple times._
 
 #
+
+> ### _Checking for attributes in the KML File_
 
