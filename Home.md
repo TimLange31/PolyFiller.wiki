@@ -18,10 +18,11 @@ _PolyFiller stores this token into a KEY file so you don't have to insert it mul
 
 > ### _Checking for attributes in the KML File_
 
-### The name header and filename:
+### The name header and name of the file:
+Make sure that **both** the file name and header are `country_prefix + city_name`
 
 ```html
-<name>FR_Toulouse</name>       <!--country_prefix + city_name-->
+<name>FR_Toulouse</name>
 ```
 
 ### The polygon attributes:
