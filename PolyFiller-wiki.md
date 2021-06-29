@@ -1,6 +1,6 @@
 # Welcome to the PolyFiller wiki!
 
-> ### _Polyfiller uses the Mapbox API to generate streetnames out of the corresponding coordinates_
+> ### _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
 
 To get an usable API Key for PolyFiller follow these steps:
 - Go to the [Mapbox Website](https://www.mapbox.com/) and create an account. <br>
