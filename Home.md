@@ -1,18 +1,17 @@
 # Welcome to the PolyFiller wiki!
 
-
-- [Mapbox Token](https://github.com/TimLangePN/PolyFiller/wiki#polyfiller-uses-the-mapbox-api-to-generate-street-names-out-of-the-corresponding-coordinates)
+- [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)> 
 - [KML Attributes](https://github.com/TimLangePN/PolyFiller/wiki#checking-for-attributes-in-the-kml-file)
 - [Exporting in QGIS](https://github.com/TimLangePN/PolyFiller/wiki#kml-export-in-qgis)
-- [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)> 
+
 <br>
 
-## _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
+## _Using PolyFiller_
 
-To get an usable API Key for PolyFiller follow these steps:
-- Create an account on the [Mapbox Website](https://www.mapbox.com/)<br>
-- Copy the token from the [Account Page](https://account.mapbox.com/)<br>
-_PolyFiller stores this token into a KEY file so you don't have to insert it multiple times._
+Using PolyFiller is very straightforward, when opening the tool for the first time it will ask you for a Mapbox API key. <br>
+That you get from _[The Mapbox Website](https://account.mapbox.com/)_ <br>
+Once the API Key has been validated you see the main screen where you can insert a KML and the amount of POI's that you want to see generated per Polygon. <br>
+The .csv will automatically be created within the same folder as the KML.
 
 #
 
@@ -71,10 +70,3 @@ Exporting your SHP File to a KML can be a bit tricky, but by using the following
 #
 
 <br>
-
-## _Using PolyFiller_
-
-Using PolyFiller is very straightforward, when opening the tool for the first time it will ask you for a Mapbox API key. <br>
-That you get from [Mapbox](https://account.mapbox.com/) <br>
-Once the API Key has been validated you see the main screen where you can insert a KML and the amount of POI's that you want to see generated per Polygon. <br>
-The .csv will automatically be created within the same folder as the KML.
