@@ -74,4 +74,5 @@ Exporting your SHP File to a KML can be a bit tricky, but by using the following
 
 > ## _Using PolyFiller_
 
-Using PolyFiller is very straightforward, when opening the tool for the first time it will ask for the Mapbox API key that you can copy from The Mapbox [Account Page](https://account.mapbox.com/)<br>
+Using PolyFiller is very straightforward, when opening the tool for the first time it will ask for the Mapbox API key. <br>
+That you can copy from The Mapbox [Account Page](https://account.mapbox.com/) <br>
