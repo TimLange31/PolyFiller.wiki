@@ -10,13 +10,13 @@
 
 # 
 
-> ### Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
+### Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
 
 # 
 
 <br>
 
-> ## _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
+## _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
 
 To get an usable API Key for PolyFiller follow these steps:
 - Create an account on the [Mapbox Website](https://www.mapbox.com/)<br>
@@ -27,7 +27,7 @@ _PolyFiller stores this token into a KEY file so you don't have to insert it mul
 
 <br>
 
-> ## _Checking for attributes in the KML File_
+## _Checking for attributes in the KML File_
 
 ### The name header and name of the file:
 Check that **both** the file name and header are `country_prefix + city_name` (e.g. FR_Toulouse) <br>
@@ -70,7 +70,7 @@ Only use KML files with non overlapping polygons.
 
 <br>
 
-> ## _KML export in QGIS_
+## _KML export in QGIS_
 Exporting your SHP File to a KML can be a bit tricky, but by using the following settings you should have no issues with PolyFiller:
 > _QGIS 3.16 Example_:
 
@@ -80,7 +80,7 @@ Exporting your SHP File to a KML can be a bit tricky, but by using the following
 
 <br>
 
-> ## _Using PolyFiller_
+## _Using PolyFiller_
 
 Using PolyFiller is very straightforward, when opening the tool for the first time it will ask you for a Mapbox API key. <br>
 That you get from [Mapbox](https://account.mapbox.com/) <br>
