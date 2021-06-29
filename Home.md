@@ -77,3 +77,4 @@ Exporting your SHP File to a KML can be a bit tricky, but by using the following
 Using PolyFiller is very straightforward, when opening the tool for the first time it will ask you for a Mapbox API key. <br>
 That you get from [Mapbox](https://account.mapbox.com/) <br>
 Once the API Key has been validated you see the main screen where you can insert a KML and the amount of POI's that you want to see generated per Polygon.
+The .csv will automatically be created within the same folder as the KML.
