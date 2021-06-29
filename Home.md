@@ -31,10 +31,10 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 <br>
 
 ### The polygon attributes:
-Check the following attributes:
-- `zone_code` in name header
-- `tariff_range` in description field
-- `styleUrl` _#style6_ or less (more than 6 styles is useless in our Usecase)
+Check the following fields:
+- `zone_code` in _name_
+- `tariff_range` in _description_
+- `styleUrl` _#style6_ or less (_more than 6 styles is useless in our case_)
 
 > _KML Example_:
 ```html
@@ -46,7 +46,7 @@ Check the following attributes:
 <br>
 
 ### The coordinates:
-only use KML files with non overlapping polygons.
+Only use KML files with non overlapping polygons.
 > _KML Example_:
 ```html
 <coordinates>
