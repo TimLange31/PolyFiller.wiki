@@ -1,6 +1,6 @@
 # Welcome to the PolyFiller wiki!
 
-- [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)> 
+- [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)
 - [KML Attributes](https://github.com/TimLangePN/PolyFiller/wiki#checking-for-attributes-in-the-kml-file)
 - [Exporting in QGIS](https://github.com/TimLangePN/PolyFiller/wiki#kml-export-in-qgis)
 
