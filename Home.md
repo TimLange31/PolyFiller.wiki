@@ -57,3 +57,7 @@ Check that the following attributes are filled:
     1.4296621437324202,43.59769370449716,0.000
 </coordinates>
 ```
+
+<br>
+
+> ## _Saving a KML in QGIS_
