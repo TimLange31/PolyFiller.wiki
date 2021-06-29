@@ -10,7 +10,7 @@
 
 # 
 
-### Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
+## Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
 
 # 
 
@@ -39,6 +39,7 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 <br>
 
 ### The polygon attributes:
+
 Check the following fields:
 - `zone_code` in _name_
 - `tariff_range` in _description_
