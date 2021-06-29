@@ -12,8 +12,6 @@
 
 ## Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
 
-# 
-
 <br>
 
 ## _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
