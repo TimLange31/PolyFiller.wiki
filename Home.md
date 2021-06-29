@@ -6,7 +6,7 @@
 
 <br>
 
-## _Using PolyFiller_
+## Using PolyFiller
 
 Using PolyFiller is very straightforward, when opening the tool for the first time it will ask you for a Mapbox API key. <br>
 That you get from _[The Mapbox Website](https://account.mapbox.com/)_ <br>
@@ -17,7 +17,7 @@ The .csv will automatically be created within the same folder as the KML.
 
 <br>
 
-## _Checking for attributes in the KML File_
+## Checking for attributes in the KML File
 
 ### The name header and name of the file:
 Check that **both** the file name and header are `country_prefix + city_name` (e.g. FR_Toulouse) <br>
@@ -61,7 +61,7 @@ Only use KML files with non overlapping polygons.
 
 <br>
 
-## _KML export in QGIS_
+## KML export in QGIS
 Exporting your SHP File to a KML can be a bit tricky, but by using the following settings you should have no issues with PolyFiller:
 > _QGIS 3.16 Example_:
 
