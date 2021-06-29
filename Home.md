@@ -4,8 +4,9 @@ Index:
 - [Mapbox API](https://github.com/TimLangePN/PolyFiller/wiki#polyfiller-uses-the-mapbox-api-to-generate-street-names-out-of-the-corresponding-coordinates)
 - [KML Attributes](https://github.com/TimLangePN/PolyFiller/wiki#checking-for-attributes-in-the-kml-file)
 
-
 # 
+
+<br>
 
 > ### _Polyfiller uses the Mapbox API to generate street names out of the corresponding coordinates_
 
@@ -16,6 +17,8 @@ _PolyFiller stores this token into a KEY file so you don't have to insert it mul
 
 #
 
+<br>
+
 > ### _Checking for attributes in the KML File_
 
 ### The name header and name of the file:
@@ -24,6 +27,8 @@ Check that **both** the file name and header are `country_prefix + city_name` (e
 ```html
 <name>FR_Toulouse</name>
 ```
+
+<br>
 
 ### The polygon attributes:
 Check that the following attributes are filled:
@@ -37,6 +42,8 @@ Check that the following attributes are filled:
 <description><![CDATA[<p>4 - 4,99</p>]]></description>
 <styleUrl>#style4</styleUrl>                   
 ```
+
+<br>
 
 ### The coordinates:
 
