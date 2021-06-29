@@ -12,7 +12,7 @@
 
 To get an usable API Key for PolyFiller follow these steps:
 - Create an account on the [Mapbox Website](https://www.mapbox.com/)<br>
-- Copy the token from [Mapbox Account Page](https://account.mapbox.com/)<br>
+- Copy the token from the [Account Page](https://account.mapbox.com/)<br>
 _PolyFiller stores this token into a KEY file so you don't have to insert it multiple times._
 
 #
