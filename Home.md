@@ -6,8 +6,6 @@
 - [Exporting in QGIS](https://github.com/TimLangePN/PolyFiller/wiki#kml-export-in-qgis)
 - [Using PolyFiller](https://github.com/TimLangePN/PolyFiller/wiki#using-polyfiller)
 
-<br>
-
 # 
 
 ## Download PolyFiller [here](https://github.com/TimLangePN/PolyFiller/releases) <br>
